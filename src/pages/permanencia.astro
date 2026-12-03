@@ -1,0 +1,52 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Footer from '../components/Footer.astro';
+
+// Ruta respetando el base: '/portafolio' de astro.config.mjs
+const pdfUrl = "/portafolio/docs/permanencia.pdf";
+---
+
+<Layout title="Permanencia | Cristian Portafolio">
+  <main class="grow pt-24 max-w-5xl mx-auto px-6 w-full space-y-8 pb-16">
+    
+    <!-- Encabezado y botón de descarga -->
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-800 pb-6">
+      <div>
+        <h1 class="text-3xl font-bold text-white tracking-tight">Permanencia</h1>
+        <p class="text-sm text-slate-400 mt-1">
+          Documentación oficial y evidencias de permanencia académica.
+        </p>
+      </div>
+
+      <a
+        href={pdfUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        download="Permanencia_Cristian.pdf"
+        class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition shadow-lg shadow-emerald-500/10"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+        </svg>
+        Descargar PDF
+      </a>
+    </div>
+
+    <!-- Contenedor del Visor PDF -->
+    <div class="w-full h-[75vh] min-h-[550px] bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-2xl">
+      <iframe
+        src={`${pdfUrl}#view=FitH`}
+        class="w-full h-full border-0"
+        title="Documento de Permanencia"
+      >
+        <p class="p-6 text-slate-300 text-sm">
+          Tu navegador no admite la vista previa de PDF. 
+          <a href={pdfUrl} class="text-emerald-400 underline font-semibold">Haz clic aquí para descargar el documento</a>.
+        </p>
+      </iframe>
+    </div>
+
+  </main>
+
+  <Footer />
+</Layout>
