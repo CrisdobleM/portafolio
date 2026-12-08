@@ -1,118 +1,231 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Footer from '../components/Footer.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+const modeloNegocio = [
+  {
+    elemento: "Clientes",
+    descripcion: "Estudiantes y docentes del TESSFP, egresados y jóvenes profesionistas de la región que buscan proyectar una imagen profesional."
+  },
+  {
+    elemento: "Propuesta de valor",
+    descripcion: "Relojes con diseño atractivo y alta durabilidad a precio de estudiante, con asesoría digital para elegir el modelo ideal y entrega inmediata en la zona."
+  },
+  {
+    elemento: "Solución tecnológica",
+    descripcion: "Página web con catálogo interactivo, recomendador de reloj según estilo/presupuesto, sistema de apartados en línea y panel de control de inventario y ventas."
+  },
+  {
+    elemento: "Canales",
+    descripcion: "Página web, redes sociales (TikTok e Instagram con videos cortos), módulos informativos en eventos del tecnológico y ventas directas por recomendación."
+  },
+  {
+    elemento: "Ingresos",
+    descripcion: "Venta de relojes (clásicos, deportivos y minimalistas), correas intercambiables, estuches de regalo y servicio básico de ajuste o cambio de batería."
+  },
+  {
+    elemento: "Costos principales",
+    descripcion: "Compra de inventario inicial a proveedores, hospedaje web y dominio, empaques, publicidad en redes sociales y logística de entrega local."
+  },
+  {
+    elemento: "Aliados",
+    descripcion: "Proveedores mayoristas de relojería, creadores de contenido estudiantil y emprendedores locales."
+  }
+];
 ---
 
-<Layout title="Emprendimiento Social y Económico | Portafolio">
-  <main class="max-w-5xl mx-auto px-6 py-12 text-gray-200">
-    <!-- Encabezado -->
-    <div class="mb-10 pb-6 border-b border-gray-800">
-      <span class="text-xs uppercase tracking-widest text-purple-400 font-semibold">Evidencia 03</span>
-      <h1 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Emprendimiento Social y Económico</h1>
-      <p class="text-gray-400 mt-2 text-sm sm:text-base">
-        Lienzo de modelo de negocio orientado al impacto: solución digital autosustentable con valor social medible.
-      </p>
-    </div>
+<Layout title="Emprendimiento: Tiempo Exacto | Cristian Martinez Meliton">
+  <main class="grow pt-24 max-w-5xl mx-auto px-6 w-full space-y-16 pb-20">
 
-    <!-- Problema y Beneficiarios -->
-    <section class="mb-10 bg-gray-900/60 border border-gray-800 rounded-xl p-6">
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div>
-          <h2 class="text-lg font-bold text-white mb-2 flex items-center gap-2">
-            <span class="w-2.5 h-2.5 rounded-full bg-purple-500"></span>
-            Necesidad y Problema Validado
-          </h2>
-          <p class="text-gray-300 text-sm leading-relaxed">
-            Pequeños productores locales, cooperativas artesanales y comercios familiares de la región carecen de canales digitales accesibles para visibilizar sus productos, dependiendo de intermediarios que absorben entre el 30% y el 50% de sus ganancias netas.
+    <!-- BLOQUE 10 · TEMA -->
+    <section class="space-y-8">
+      <div class="border-b border-slate-800 pb-6 space-y-3">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold tracking-wider uppercase">
+            10 · TEMA
+          </span>
+          <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">
+            Tutoría 501 · TESSFP
+          </span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+          Emprendimiento: <span class="text-emerald-400">Tiempo Exacto</span>
+        </h1>
+
+        <p class="text-slate-300 text-base leading-relaxed max-w-3xl">
+          Una tienda en línea y punto de venta cerca del TESSFP especializada en relojes funcionales, elegantes y accesibles para estudiantes y profesionales, con asesoría personalizada y gestión digital.
+        </p>
+      </div>
+
+      <!-- Problema, Solución y Valor Social -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 space-y-3">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-rose-400">
+            El problema
+          </span>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Muchos estudiantes y jóvenes profesionistas quieren proyectar seguridad, puntualidad y buena imagen, pero los relojes de calidad suelen tener precios inaccesibles o se venden sin asesoría sobre cuál elegir según su estilo y presupuesto.
           </p>
         </div>
-        <div>
-          <h2 class="text-lg font-bold text-white mb-2 flex items-center gap-2">
-            <span class="w-2.5 h-2.5 rounded-full bg-purple-500"></span>
-            Población Beneficiaria
-          </h2>
-          <p class="text-gray-300 text-sm leading-relaxed">
-            Productores y artesanos locales de municipios de la zona norte del Estado de México, así como consumidores directos que buscan comercio justo, trazabilidad y productos de identidad cultural sin sobreprecio.
+
+        <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 space-y-3">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-400">
+            La solución
+          </span>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Catálogo digital con probador virtual y guía de estilos según ocasión, compra rápida desde el celular con entrega en el campus o envío local, y garantía directa.
+          </p>
+        </div>
+
+        <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 space-y-3">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-sky-400">
+            Valor social
+          </span>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Fomentar la cultura de la puntualidad y el desarrollo profesional en la comunidad estudiantil, ofreciendo opciones duraderas a precios justos y generando ingresos extra para estudiantes mediante un programa de embajadores.
           </p>
         </div>
       </div>
-    </section>
 
-    <!-- Lienzo de Modelo de Negocio de Impacto -->
-    <section class="mb-12">
-      <h2 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
-        <span class="w-2.5 h-2.5 rounded-full bg-purple-500"></span>
-        Lienzo de Modelo de Negocio de Impacto Social
-      </h2>
+      <!-- Tabla Modelo de Negocio -->
+      <div class="space-y-4">
+        <h2 class="text-2xl font-bold text-white tracking-tight">Modelo de negocio</h2>
+        <div class="overflow-x-auto bg-slate-900/60 border border-slate-800 rounded-2xl">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-slate-800 bg-slate-950/60">
+                <th class="py-3.5 px-5 text-xs font-bold uppercase tracking-wider text-emerald-400 w-1/4">
+                  Elemento
+                </th>
+                <th class="py-3.5 px-5 text-xs font-bold uppercase tracking-wider text-slate-300">
+                  Descripción
+                </th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/80 text-sm">
+              {modeloNegocio.map((fila) => (
+                <tr class="hover:bg-slate-800/30 transition">
+                  <td class="py-4 px-5 font-semibold text-white align-top">
+                    {fila.elemento}
+                  </td>
+                  <td class="py-4 px-5 text-slate-300 leading-relaxed">
+                    {fila.descripcion}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        <!-- Propuesta de Valor -->
-        <div class="bg-gray-900 border border-gray-800 rounded-xl p-5">
-          <span class="text-xs font-bold text-purple-400 uppercase">Propuesta de Valor</span>
-          <h3 class="font-bold text-white text-base mt-1 mb-2">Plataforma Comunitaria Digital</h3>
-          <p class="text-xs text-gray-400 leading-relaxed">
-            Catálogo web interactivo sin comisiones abusivas, con perfiles narrativos que destacan la historia artesanal y geolocalización directa de los talleres.
-          </p>
+      <!-- Números Iniciales (Estimados) -->
+      <div class="space-y-4">
+        <h2 class="text-2xl font-bold text-white tracking-tight">Números iniciales (estimados)</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+          <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-5">
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Ticket promedio</p>
+            <p class="text-2xl font-bold text-emerald-400 mt-1">$450 MXN</p>
+          </div>
+          <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-5">
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Meta mensual</p>
+            <p class="text-2xl font-bold text-white mt-1">60 relojes</p>
+            <p class="text-xs text-slate-400 mt-1">15 clientes a la semana</p>
+          </div>
+          <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-5">
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Ingreso esperado</p>
+            <p class="text-2xl font-bold text-emerald-400 mt-1">$27,000 MXN</p>
+            <p class="text-xs text-slate-400 mt-1">Proyección mensual</p>
+          </div>
         </div>
 
-        <!-- Recursos Clave -->
-        <div class="bg-gray-900 border border-gray-800 rounded-xl p-5">
-          <span class="text-xs font-bold text-purple-400 uppercase">Recursos Clave</span>
-          <h3 class="font-bold text-white text-base mt-1 mb-2">Tecnología y Comunidad</h3>
-          <p class="text-xs text-gray-400 leading-relaxed">
-            Stack open source (Astro + FastAPI), infraestructura en la nube bajo esquemas de capa gratuita y vinculación con delegaciones locales y ferias comunitarias.
-          </p>
+        <div class="bg-slate-900/40 border border-slate-800 rounded-2xl p-5 text-sm text-slate-300">
+          <span class="font-bold text-emerald-400">Primer paso:</span> Un mes de prueba con un lote inicial de 20 piezas promocionadas en redes y dentro del tecnológico para medir los estilos más demandados.
         </div>
+      </div>
 
-        <!-- Canales y Relación -->
-        <div class="bg-gray-900 border border-gray-800 rounded-xl p-5">
-          <span class="text-xs font-bold text-purple-400 uppercase">Canales de Acceso</span>
-          <h3 class="font-bold text-white text-base mt-1 mb-2">Acceso Móvil Omnicanal</h3>
-          <p class="text-xs text-gray-400 leading-relaxed">
-            Sitio web ultra liviano para conexiones de bajo ancho de banda y código QR impreso en módulos de venta física para compra directa.
-          </p>
-        </div>
+      <!-- Aporte como Ingeniero en Informática -->
+      <div class="bg-gradient-to-br from-slate-900 to-slate-950 border border-emerald-500/30 rounded-2xl p-6 sm:p-8 space-y-3">
+        <h2 class="text-xl font-bold text-white">Mi aporte como Ingeniero en Informática</h2>
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+          Desarrollar la plataforma web completa: catálogo en línea con filtros inteligentes, base de datos de inventario y clientes, sistema de apartados y reportes automatizados de ventas para identificar qué modelos se venden más y optimizar la compra de mercancía.
+        </p>
+      </div>
 
-        <!-- Costos Iniciales -->
-        <div class="bg-gray-900 border border-gray-800 rounded-xl p-5">
-          <span class="text-xs font-bold text-purple-400 uppercase">Costos Iniciales Estimados</span>
-          <h3 class="font-bold text-white text-base mt-1 mb-2">$3,200 MXN (Fase Inicial)</h3>
-          <p class="text-xs text-gray-400 leading-relaxed">
-            Registro de dominio anual ($450 MXN), material impreso informativo con QR ($1,200 MXN) y hosting básico de base de datos ($1,550 MXN anual).
-          </p>
+      <!-- Reflexión Individual -->
+      <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-xl font-bold text-white">Reflexión individual</h2>
+          <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">
+            Mi aprendizaje de la actividad
+          </span>
         </div>
-
-        <!-- Modelo de Sostenibilidad -->
-        <div class="bg-gray-900 border border-gray-800 rounded-xl p-5">
-          <span class="text-xs font-bold text-purple-400 uppercase">Fuentes de Ingreso</span>
-          <h3 class="font-bold text-white text-base mt-1 mb-2">Servicios Complementarios</h3>
-          <p class="text-xs text-gray-400 leading-relaxed">
-            Micro-servicios opcionales de digitalización de inventario, fotografía de producto y apoyo en configuración técnica, manteniendo la plataforma libre de cuotas fijas a productores iniciales.
-          </p>
-        </div>
-
-        <!-- Indicador de Impacto -->
-        <div class="bg-gray-900 border border-purple-500/50 rounded-xl p-5 shadow-lg shadow-purple-950/20">
-          <span class="text-xs font-bold text-green-400 uppercase">Indicador Clave (KPI)</span>
-          <h3 class="font-bold text-white text-base mt-1 mb-2">+40% Ingreso Directo</h3>
-          <p class="text-xs text-gray-300 leading-relaxed">
-            Incremento en el margen de ganancia neta percibida por el productor al reducir la intermediación comercial tradicional.
-          </p>
-        </div>
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+          Esta actividad me enseñó que una buena idea no basta si no se sabe comunicar el valor real que aporta en pocos segundos. Al preparar el pitch tuve que ir más allá de decir "vendo relojes" y enfocarme en lo que realmente busca el cliente: seguridad, puntualidad e imagen profesional. También comprobé cómo mi carrera en Ingeniería en Informática puede potenciar un negocio comercial tradicional mediante una plataforma web de ventas, recomendación e inventario que agiliza la atención y evita pérdidas. Me gustaría seguir desarrollando esta idea, empezando con una prueba pequeña de catálogo digital para validar los modelos favoritos de mis compañeros y mejorar mi forma de presentar proyectos.
+        </p>
       </div>
     </section>
 
-    <!-- Reflexión de Cierre -->
-    <section class="bg-gradient-to-br from-purple-950/40 to-gray-900 border border-purple-900/50 rounded-xl p-6">
-      <h2 class="text-xl font-bold text-white mb-3">Reflexión de Cierre: Equilibrio entre Sostenibilidad e Impacto</h2>
-      <p class="text-gray-300 leading-relaxed text-sm sm:text-base">
-        El equilibrio entre sostenibilidad económica e impacto social se alcanza cuando la tecnología se concibe como una herramienta facilitadora y no como un negocio extractivo. Un emprendimiento con impacto no debe basarse en cobrar altas cuotas a quienes menos tienen, sino en crear un ecosistema donde los costos operativos se mantengan reducidos mediante código eficiente y arquitectura optimizada, permitiendo que la autosuficiencia provenga de capacitaciones y servicios de valor agregado, mientras el beneficio económico principal queda en las familias productoras.
-      </p>
+    <!-- BLOQUE 11 · CIERRE -->
+    <section class="border-t border-slate-800 pt-14 space-y-8">
+      <div class="space-y-2">
+        <span class="px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-400 text-xs font-bold tracking-wider uppercase">
+          11 · CIERRE
+        </span>
+        <h2 class="text-3xl font-bold text-white tracking-tight pt-2">Reflexión final</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 space-y-3">
+          <h3 class="text-base font-bold text-emerald-400">Lo que aprendí</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Que conocerme a mí mismo es tan importante como aprender a programar. Entender mis emociones, mis fortalezas y mis áreas de oportunidad me ayuda a tomar mejores decisiones, mantener la disciplina y trabajar mejor en equipo.
+          </p>
+        </div>
+
+        <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 space-y-3">
+          <h3 class="text-base font-bold text-emerald-400">Cómo he evolucionado</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Hoy soy más organizado, valoro mucho más la puntualidad y la gestión de mi tiempo, tengo metas más claras y me siento más seguro al presentar mis proyectos frente a los demás. También aprendí a pedir ayuda y colaborar cuando es necesario.
+          </p>
+        </div>
+
+<!-- Reproductor de Video Embebido (YouTube) -->
+<div class="space-y-3">
+  <h2 class="text-xl font-bold text-white">Pitch del Proyecto</h2>
+  <div class="w-full max-w-3xl mx-auto bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-2xl aspect-video">
+    <iframe
+      class="w-full h-full border-0"
+      src="https://www.youtube.com/embed/BGUre586eXg"
+      title="Pitch Emprendimiento Tiempo Exacto"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+    ></iframe>
+  </div>
+</div>
+
+        <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 space-y-3">
+          <h3 class="text-base font-bold text-emerald-400">Cómo me visualizo</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Me veo como un ingeniero en informática que crea soluciones tecnológicas útiles y funcionales, que sigue aprendiendo constantemente y que contribuye a su comunidad y entorno laboral con ética, responsabilidad y profesionalismo.
+          </p>
+        </div>
+      </div>
+
+      <!-- Cita de cierre y firma -->
+      <blockquote class="bg-slate-900/40 border-l-4 border-emerald-500 rounded-r-2xl p-6 space-y-3">
+        <p class="text-base text-slate-200 italic leading-relaxed">
+          "Este portafolio es una fotografía de quién soy hoy y un recordatorio de hacia dónde voy. Lo seguiré actualizando conforme crezca como persona, estudiante y profesionista."
+        </p>
+        <footer class="text-sm font-bold text-emerald-400">
+          — Cristian Martinez Meliton
+        </footer>
+      </blockquote>
     </section>
 
-    <div class="mt-10">
-      <a href="/portafolio/" class="inline-flex items-center gap-2 text-sm text-purple-400 hover:text-purple-300 transition">
-        ← Volver al panel principal
-      </a>
-    </div>
   </main>
+
+  <Footer />
 </Layout>
